@@ -1,0 +1,50 @@
+.current {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+}
+
+.current strong {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: end;
+}
+
+.note {
+  grid-column: span 2;
+}
+
+.submit {
+  grid-column: span 2;
+  justify-self: end;
+}
+
+.historyTitle {
+  margin: 22px 0 10px;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.history {
+  max-height: 360px;
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.history :global(.table) td,
+.history :global(.table) th {
+  padding: 9px 10px;
+}
+
+.history :global(.table) th {
+  position: sticky;
+  top: 0;
+}

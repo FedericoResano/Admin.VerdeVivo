@@ -1,0 +1,38 @@
+/* Design tokens: la paleta definida para Verde Vivo. Todo el CSS usa estas variables. */
+:root {
+  /* Paleta */
+  --color-bg: #f5efe6;            /* Crema: fondo general */
+  --color-card: #fffcf7;          /* Blanco cálido: cards */
+  --color-header: #3c4638;        /* Verde oscuro: header / navbar */
+  --color-primary: #526b50;       /* Verde oliva: botones principales */
+  --color-primary-hover: #3c4638; /* Verde oscuro: hover */
+  --color-secondary: #c68b62;     /* Terracota: botones secundarios */
+  --color-badge: #e6d5c3;         /* Beige: etiquetas */
+  --color-text: #46382e;          /* Marrón oscuro: texto principal */
+  --color-text-muted: #82766a;    /* Marrón grisáceo: texto secundario */
+  --color-border: #ded2c3;        /* Beige suave: bordes */
+  --color-promo: #e8c9a8;         /* Durazno: promociones */
+
+  /* Derivados (tonos de la misma paleta) */
+  --color-secondary-hover: #b0754d;
+  --color-leaf-soft: #e7eadb;     /* fondo de chips "Guía de cuidados" */
+  --color-image-bg: linear-gradient(160deg, #f3e9dc 0%, #e9dac7 100%);
+  --color-danger: #a84a32;
+  --color-on-dark: #f5efe6;
+
+  /* Tipografía */
+  --font-serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Forma y profundidad */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(70 56 46 / 6%), 0 8px 24px rgb(70 56 46 / 7%);
+  --shadow-pop: 0 12px 40px rgb(60 70 56 / 22%);
+
+  --container: 1320px;
+  --header-height: 76px;
+  --transition: 160ms ease;
+}
